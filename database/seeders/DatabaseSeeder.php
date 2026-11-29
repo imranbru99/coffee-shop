@@ -249,5 +249,7 @@ Staff: bar and wholesale updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
